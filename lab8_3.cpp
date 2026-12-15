@@ -2,7 +2,15 @@
 using namespace std;
 
 char before(char x){
-	//Write your function definition here
+    if (int(x) < 65 || int(x) > 90){
+        x = '0';
+        return x;
+    }
+    x = x - 1;
+    if (x == '@'){
+        x = 'Z';
+    }
+    return x;
 }
 
 int main(){
